@@ -12,7 +12,21 @@ export interface DriveFileMeta {
   webViewLink?: string;
 }
 
-const FIELDS = 'id,name,mimeType,modifiedTime,size,md5Checksum,webViewLink,nextPageToken';
+// Drive v3 `files.list` mengembalikan objek { files, nextPageToken }, sehingga
+// field harus diawali `files(...)`. Tanpa awalan itu API menolak dengan
+// 400 "Invalid field selection id".
+const LIST_FIELDS = 'files(id,name,mimeType,modifiedTime,size,md5Checksum,webViewLink),nextPageToken';
+
+export function buildListFilesUrl(folderId: string, pageToken?: string): string {
+  const q = encodeURIComponent(
+    `'${folderId}' in parents and trashed = false and mimeType != 'application/vnd.google-apps.folder'`
+  );
+  return (
+    `https://www.googleapis.com/drive/v3/files?q=${q}` +
+    `&fields=${encodeURIComponent(LIST_FIELDS)}&pageSize=100&orderBy=modifiedTime desc` +
+    (pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : '')
+  );
+}
 
 export class DriveClient {
   constructor(private readonly creds: ServiceAccountCredentials) {}
@@ -20,15 +34,11 @@ export class DriveClient {
   async listFolderFiles(folderId: string, maxFiles = 500): Promise<DriveFileMeta[]> {
     if (!folderId) return [];
     const token = await getGoogleAccessToken(this.creds, DRIVE_SCOPES);
-    const q = encodeURIComponent(`'${folderId}' in parents and trashed = false and mimeType != 'application/vnd.google-apps.folder'`);
     const files: DriveFileMeta[] = [];
     let pageToken: string | undefined;
 
     do {
-      const url =
-        `https://www.googleapis.com/drive/v3/files?q=${q}` +
-        `&fields=${encodeURIComponent(FIELDS)}&pageSize=100&orderBy=modifiedTime desc` +
-        (pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : '');
+      const url = buildListFilesUrl(folderId, pageToken);
       const resp = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
       if (!resp.ok) {
         throw new Error(`Drive files.list error (${resp.status}): ${await resp.text()}`);
