@@ -575,7 +575,7 @@ app.post('/api/publish', async (c) => {
 
 app.post('/api/patrol/run', async (c) => {
   if (!canWrite(user(c).role)) return c.text('Forbidden', 403);
-  const res = await runPatrolTick(c.env);
+  const res = await runPatrolTick(c.env, { manual: true });
   return redirectWith(c, 'ok', res.message, '/');
 });
 

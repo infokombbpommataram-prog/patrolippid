@@ -204,13 +204,25 @@ export interface PatrolTickResult {
   message: string;
 }
 
-export async function runPatrolTick(env: Env): Promise<PatrolTickResult> {
+export async function runPatrolTick(
+  env: Env,
+  opts: { manual?: boolean } = {}
+): Promise<PatrolTickResult> {
   const db = await loadDatabase(env);
   const publishedIds = Array.from(
     new Set(db.dokumen.filter((d) => d.status_publikasi === 'terbit').map((d) => d.item_id))
   );
   const queue = buildPatrolQueue(db.items, publishedIds);
   const state = await loadState(env, queue);
+
+  // Operator menekan "Jalankan Satu Batch Patroli" setelah antrean hari ini
+  // selesai (mis. baru mengunggah dokumen) -> mulai putaran baru, bukan diam.
+  if (opts.manual && state.selesai) {
+    state.cursor = 0;
+    state.queue = queue;
+    state.selesai = queue.length === 0;
+    state.ringkasan_terkirim = false;
+  }
   const batchSize = Math.max(1, Math.min(10, Number(env.PATROL_BATCH_SIZE || '2')));
   const { batch, nextCursor, done } = takeBatch(state.queue, state.cursor, batchSize);
   const at = new Date().toISOString();
