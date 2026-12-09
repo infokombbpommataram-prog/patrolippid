@@ -35,22 +35,35 @@ Catatan: aplikasi membaca header, bukan posisi kolom. Baris yang tidak valid dil
 1. Aktifkan Sheets API dan Drive API.
 2. Buat Service Account, unduh JSON key. Simpan isinya sebagai secret `GOOGLE_SERVICE_ACCOUNT_JSON` (satu baris JSON; jangan commit).
 3. Buat **OAuth Client ID** tipe Web Application.
-   - Authorized redirect URI: `https://<PATROLI_BASE_URL>/auth/callback`
+   - Authorized redirect URI: `https://patroli-ppid-bpommtr.infokom-bbpommataram.workers.dev/auth/callback`
    - Untuk dev lokal, tambahkan juga `http://localhost:8787/auth/callback`.
+   - Bila memakai domain/akun Cloudflare lain, sesuaikan dengan URL Worker Patroli Anda.
 4. Simpan `GOOGLE_OAUTH_CLIENT_ID`, `GOOGLE_OAUTH_CLIENT_SECRET`, dan `SESSION_SECRET` acak ≥32 karakter.
 
 Login hanya mengizinkan email yang ada di tab `pengguna` dengan `aktif = TRUE`. Email lain mendapat 403. Peran `viewer` hanya membaca; `pic` hanya melihat item yang `pic_id`-nya terhubung ke email Google di tab `pic` (isi `email_google` PIC dengan benar). Menu PIC dan Log hanya untuk `admin`/`operator`.
 
 ## 5. Cloudflare KV & Konfigurasi Worker
 
-Buat dua namespace (boleh dipakai bersama kedua Worker):
+KV untuk akun ini **sudah dibuat dan diisi** di kedua `wrangler.toml`:
+
+| Binding | ID | Dipakai |
+|---|---|---|
+| `SNAPSHOT` | `b3ed0b539095416eb3f5aa3e0e7040de` | kedua Worker |
+| `STATE` | `1f7b016e7b3042d99c7aca503a4a03ff` | kedua Worker |
+
+Bila memakai akun Cloudflare lain, buat ulang lalu ganti id:
 
 ```bash
 npx wrangler kv namespace create SNAPSHOT
 npx wrangler kv namespace create STATE
 ```
 
-Isi ID hasil perintah ke `apps/pangkalan/wrangler.toml` dan `apps/patroli/wrangler.toml`, lalu ganti placeholder URL:
+URL Worker untuk akun ini (subdomain `infokom-bbpommataram`):
+
+- Publik: `https://informasipublik-bpommtr.infokom-bbpommataram.workers.dev`
+- Patroli: `https://patroli-ppid-bpommtr.infokom-bbpommataram.workers.dev`
+
+Var penting:
 
 - `PATROLI_BASE_URL` — URL Worker internal, dipakai redirect OAuth dan heartbeat publik.
 - `PUBLIC_BASE_URL` — URL Worker publik, dipakai black-box dan heartbeat patroli.
@@ -85,14 +98,14 @@ pnpm test
 pnpm build                     # dry-run kedua Worker
 pnpm deploy:pangkalan          # deploy Worker publik
 pnpm deploy:patroli            # deploy Worker internal
-# atau keduanya: pnpm deploy
+# atau keduanya (dengan preflight): pnpm run deploy:all
 ```
 
 Deploy lewat GitHub Actions: jalankan workflow **Deploy** (Actions → Deploy → Run workflow). Siapkan sekali di repository:
 
 1. Settings → Secrets and variables → Actions → New repository secret:
    - `CLOUDFLARE_API_TOKEN` — token dengan izin *Workers Scripts:Edit* + *Workers KV Storage:Edit*.
-   - `CLOUDFLARE_ACCOUNT_ID` — ID akun Cloudflare.
+   - `CLOUDFLARE_ACCOUNT_ID` — ID akun Cloudflare (`cee742fc4dc2975661df81944d0fa373` untuk akun ini).
 2. Settings → Environments → `production` (opsional: tambahkan required reviewer).
 3. Isi `id` KV namespace nyata di kedua `wrangler.toml` **sebelum** deploy; placeholder akan menggagalkan deploy.
 4. Secret Worker (Google, Gemini, sesi) cukup dipasang sekali dari laptop dengan `wrangler secret put`; nilainya tetap tersimpan di Cloudflare dan dipakai ulang saat deploy berikutnya. Workflow tidak menyentuh secret.

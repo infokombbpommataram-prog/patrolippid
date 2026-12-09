@@ -4,18 +4,18 @@ compatibility_date = "2026-01-01"
 
 [[kv_namespaces]]
 binding = "SNAPSHOT"
-id = "GANTI_DENGAN_KV_NAMESPACE_ID_SNAPSHOT"
+id = "b3ed0b539095416eb3f5aa3e0e7040de"
 
 [[kv_namespaces]]
 binding = "STATE"
-id = "GANTI_DENGAN_KV_NAMESPACE_ID_STATE"
+id = "1f7b016e7b3042d99c7aca503a4a03ff"
 
 [vars]
 GEMINI_MODEL = "gemini-3.5-flash-lite"
 PATROL_BATCH_SIZE = "2"
 ENVIRONMENT = "production"
-PUBLIC_BASE_URL = "https://informasipublik-bpommtr.GANTI-SUBDOMAIN.workers.dev"
-PATROLI_BASE_URL = "https://patroli-ppid-bpommtr.GANTI-SUBDOMAIN.workers.dev"
+PUBLIC_BASE_URL = "https://informasipublik-bpommtr.infokom-bbpommataram.workers.dev"
+PATROLI_BASE_URL = "https://patroli-ppid-bpommtr.infokom-bbpommataram.workers.dev"
 
 [triggers]
 # * * * * *: antrean AI (12 RPM / 400 RPD) | */5: patroli non-AI | */15: snapshot KV | 0 *: heartbeat

@@ -9,9 +9,9 @@
     "build": "pnpm --filter @ppid/pangkalan build && pnpm --filter @ppid/patroli build",
     "check": "pnpm typecheck && pnpm test",
     "impor-sites": "node scripts/impor_sites.mjs",
-    "deploy": "pnpm --filter @ppid/pangkalan deploy && pnpm --filter @ppid/patroli deploy",
-    "deploy:pangkalan": "pnpm --filter @ppid/pangkalan deploy",
-    "deploy:patroli": "pnpm --filter @ppid/patroli deploy",
+    "deploy:all": "node scripts/preflight_deploy.mjs && pnpm --filter @ppid/pangkalan run deploy && pnpm --filter @ppid/patroli run deploy",
+    "deploy:pangkalan": "pnpm --filter @ppid/pangkalan run deploy",
+    "deploy:patroli": "pnpm --filter @ppid/patroli run deploy",
     "dev:pangkalan": "pnpm --filter @ppid/pangkalan dev",
     "dev:patroli": "pnpm --filter @ppid/patroli dev"
   },

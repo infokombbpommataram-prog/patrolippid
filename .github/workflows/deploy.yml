@@ -35,14 +35,16 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm typecheck
       - run: pnpm test
+      - name: Preflight konfigurasi
+        run: node scripts/preflight_deploy.mjs
       - name: Deploy Pangkalan
         if: inputs.target == 'keduanya' || inputs.target == 'pangkalan'
         working-directory: apps/pangkalan
-        run: npx wrangler deploy
+        run: pnpm exec wrangler deploy
       - name: Deploy Patroli
         if: inputs.target == 'keduanya' || inputs.target == 'patroli'
         working-directory: apps/patroli
-        run: npx wrangler deploy
+        run: pnpm exec wrangler deploy
       - name: Ringkasan
         run: |
           echo "Deploy selesai: ${{ inputs.target }}. Secret Worker tidak diubah workflow ini."

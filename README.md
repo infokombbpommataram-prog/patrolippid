@@ -21,10 +21,10 @@ pnpm install
 pnpm typecheck
 pnpm test
 pnpm build          # wrangler deploy --dry-run untuk kedua Worker
-pnpm deploy         # deploy nyata (setelah wrangler login + KV id + secret)
+pnpm run deploy:all # deploy nyata (setelah wrangler login + KV id + secret)
 ```
 
-CI (`.github/workflows/ci.yml`) menjalankan typecheck, test, dan dry-run build pada tiap push/PR ke `main`. Deploy manual lewat workflow **Deploy** atau `pnpm deploy` dari laptop; rincian ada di `docs/SETUP.md` §6.
+CI (`.github/workflows/ci.yml`) menjalankan typecheck, test, dan dry-run build pada tiap push/PR ke `main`. Deploy manual lewat workflow **Deploy** atau `pnpm run deploy:all` dari laptop; rincian ada di `docs/SETUP.md` §6.
 
 Impor sekali jalan manifest Google Site lama (tanpa crawl, tanpa Google API):
 
