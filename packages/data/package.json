@@ -1,0 +1,16 @@
+{
+  "name": "@ppid/data",
+  "version": "3.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ppid/shared": "workspace:*",
+    "zod": "^3.23.8"
+  }
+}

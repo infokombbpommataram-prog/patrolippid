@@ -1,0 +1,22 @@
+{
+  "name": "ppid-bbpom-mataram",
+  "version": "3.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.12.0",
+  "scripts": {
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "build": "pnpm --filter @ppid/pangkalan build && pnpm --filter @ppid/patroli build",
+    "check": "pnpm typecheck && pnpm test",
+    "impor-sites": "node scripts/impor_sites.mjs",
+    "deploy": "pnpm --filter @ppid/pangkalan deploy && pnpm --filter @ppid/patroli deploy",
+    "deploy:pangkalan": "pnpm --filter @ppid/pangkalan deploy",
+    "deploy:patroli": "pnpm --filter @ppid/patroli deploy",
+    "dev:pangkalan": "pnpm --filter @ppid/pangkalan dev",
+    "dev:patroli": "pnpm --filter @ppid/patroli dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.6"
+  }
+}

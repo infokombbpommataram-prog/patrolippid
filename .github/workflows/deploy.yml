@@ -1,0 +1,48 @@
+name: Deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Worker yang dideploy
+        type: choice
+        options:
+          - keduanya
+          - pangkalan
+          - patroli
+        default: keduanya
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.12.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm test
+      - name: Deploy Pangkalan
+        if: inputs.target == 'keduanya' || inputs.target == 'pangkalan'
+        working-directory: apps/pangkalan
+        run: npx wrangler deploy
+      - name: Deploy Patroli
+        if: inputs.target == 'keduanya' || inputs.target == 'patroli'
+        working-directory: apps/patroli
+        run: npx wrangler deploy
+      - name: Ringkasan
+        run: |
+          echo "Deploy selesai: ${{ inputs.target }}. Secret Worker tidak diubah workflow ini."

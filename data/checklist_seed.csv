@@ -1,0 +1,102 @@
+item_id,kategori_id,slug,jenis_informasi,unit_id,pic_nama,pic_id,wa_e164,dokumen_wajib,tipe_cek,frekuensi,aturan_id,drive_folder_id,urutan,tampil_publik,folder_terbatas,auto_terbit,dari_form_monev,aktif
+A01,berkala,profil-bbpom-di-mataram,Profil BBPOM di Mataram,TU,,,,"Profil lembaga, alamat, kontak",statis,tahunan,statis_12bln,,1,TRUE,FALSE,TRUE,TRUE,TRUE
+A02,berkala,tugas-dan-fungsi,Tugas dan Fungsi,TU,,,,Dokumen tupoksi organisasi,statis,tahunan,statis_12bln,,2,TRUE,FALSE,TRUE,TRUE,TRUE
+A03,berkala,struktur-organisasi,Struktur Organisasi,TU,,,,Bagan struktur organisasi terbaru,statis,tahunan,statis_12bln,,3,TRUE,FALSE,TRUE,TRUE,TRUE
+A04,berkala,profil-pejabat,Profil Pejabat,TU,,,,"Nama, jabatan, foto pejabat",statis,tahunan,statis_12bln,,4,TRUE,FALSE,TRUE,TRUE,TRUE
+A05,berkala,lhkpn-pimpinan-dan-pegawai,LHKPN Pimpinan dan Pegawai,TU,,,,Bukti laporan LHKPN,periode,tahunan,tahunan_T-1,,5,FALSE,TRUE,TRUE,TRUE,TRUE
+A06,berkala,rencana-strategis,Rencana Strategis,TU,,,,Dokumen RENSTRA periode berjalan,statis,tahunan,statis_12bln,,6,TRUE,FALSE,TRUE,TRUE,TRUE
+A07,berkala,rencana-kerja-tahunan,Rencana Kerja Tahunan,TU,,,,Dokumen rencana kerja,periode,tahunan,tahun_berjalan,,7,TRUE,FALSE,TRUE,TRUE,TRUE
+A08,berkala,agenda-kegiatan,Agenda Kegiatan,TU,,,,Agenda kegiatan instansi,statis,tahunan,statis_12bln,,8,TRUE,FALSE,TRUE,TRUE,TRUE
+A12,berkala,laporan-kinerja-instansi,Laporan Kinerja Instansi,TU,,,,LAKIN,periode,tahunan,tahunan_T-1,,9,TRUE,FALSE,TRUE,TRUE,TRUE
+A13,berkala,laporan-keuangan,Laporan Keuangan,TU,,,,Laporan keuangan audited,periode,tahunan,tahunan_T-1,,10,TRUE,FALSE,TRUE,TRUE,TRUE
+A14,berkala,laporan-tahunan,Laporan Tahunan,TU,,,,Laporan tahunan organisasi,periode,tahunan,tahunan_T-1,,11,TRUE,FALSE,TRUE,TRUE,TRUE
+A09,berkala,informasi-layanan-publik,Informasi Layanan Publik,Infokom,,,,Daftar layanan publik,statis,tahunan,statis_12bln,,12,TRUE,FALSE,TRUE,TRUE,TRUE
+A10,berkala,standar-pelayanan,Standar Pelayanan,Infokom,,,,Dokumen standar pelayanan,statis,tahunan,statis_12bln,,13,TRUE,FALSE,TRUE,TRUE,TRUE
+A11,berkala,maklumat-pelayanan,Maklumat Pelayanan,Infokom,,,,Maklumat pelayanan,statis,tahunan,statis_12bln,,14,TRUE,FALSE,TRUE,TRUE,TRUE
+A15,berkala,laporan-layanan-informasi-publik,Laporan Layanan Informasi Publik,Infokom,,,,Ringkasan laporan layanan informasi,statis,tahunan,statis_12bln,,15,TRUE,FALSE,TRUE,TRUE,TRUE
+A16,berkala,laporan-survei-kepuasan-masyarakat,Laporan Survei Kepuasan Masyarakat,Infokom,,,,"Laporan SKM, SPKP, SPAK, SKM Tahunan",periode,triwulan,triwulan,,16,TRUE,FALSE,TRUE,TRUE,TRUE
+B17,serta-merta,sop-keadaan-darurat,SOP Keadaan Darurat,TU,,,,SOP evakuasi dan darurat dan Video K3,statis,tahunan,statis_12bln,,17,TRUE,FALSE,TRUE,TRUE,TRUE
+B18,serta-merta,siaran-pers,Siaran Pers,Infokom,,,,Siaran pers resmi,event,bulanan,event_30hari,,18,TRUE,FALSE,TRUE,TRUE,TRUE
+B19,serta-merta,penjelasan-publik,Penjelasan Publik,Infokom,,,,Klarifikasi isu publik,event,bulanan,event_30hari,,19,TRUE,FALSE,TRUE,TRUE,TRUE
+B20,serta-merta,informasi-produk-recall,Informasi Produk Recall,Infokom,,,,Produk ditarik dari peredaran,event,bulanan,event_30hari,,20,TRUE,FALSE,TRUE,TRUE,TRUE
+B21,serta-merta,informasi-keamanan-produk,Informasi Keamanan Produk,Infokom,,,,Informasi keamanan obat/pangan/kosmetik,statis,tahunan,statis_12bln,,21,TRUE,FALSE,TRUE,TRUE,TRUE
+B22,serta-merta,hot-issue-obat-dan-makanan,Hot Issue Obat dan Makanan,Infokom,,,,Informasi isu aktual,event,bulanan,event_30hari,,22,TRUE,FALSE,TRUE,TRUE,TRUE
+C23,setiap-saat,daftar-informasi-publik-dip,Daftar Informasi Publik (DIP),Infokom,,,,Dokumen DIP,statis,tahunan,statis_12bln,,23,TRUE,FALSE,TRUE,TRUE,TRUE
+C24,setiap-saat,daftar-informasi-dikecualikan,Daftar Informasi Dikecualikan,Infokom,,,,Informasi yang tidak terbuka,periode,tahunan,tahunan_T-1,,24,FALSE,TRUE,TRUE,TRUE,TRUE
+C25,setiap-saat,perjanjian-kinerja,Perjanjian Kinerja,TU,,,,Dokumen PK,periode,tahunan,tahun_berjalan,,25,TRUE,FALSE,TRUE,TRUE,TRUE
+C26,setiap-saat,rencana-aksi-kinerja,Rencana Aksi Kinerja,TU,,,,Dokumen rencana aksi,statis,tahunan,statis_12bln,,26,TRUE,FALSE,TRUE,TRUE,TRUE
+C27,setiap-saat,realisasi-anggaran,Realisasi Anggaran,TU,,,,Laporan realisasi anggaran,periode,bulanan,bulanan,,27,TRUE,FALSE,TRUE,TRUE,TRUE
+C28,setiap-saat,data-kepegawaian,Data Kepegawaian,TU,,,,Informasi umum pegawai,statis,tahunan,statis_12bln,,28,TRUE,FALSE,TRUE,TRUE,TRUE
+C29,setiap-saat,register-permintaan-informasi,Register Permintaan Informasi,Infokom,,,,Rekap permintaan informasi,periode,triwulan,triwulan,,29,TRUE,FALSE,TRUE,TRUE,TRUE
+C30,setiap-saat,laporan-keberatan-informasi,Laporan Keberatan Informasi,Infokom,,,,Rekap keberatan informasi,statis,tahunan,statis_12bln,,30,TRUE,FALSE,TRUE,TRUE,TRUE
+C31,setiap-saat,mekanisme-permohonan-informasi,Mekanisme Permohonan Informasi,Infokom,,,,Alur permohonan informasi,statis,tahunan,statis_12bln,,31,TRUE,FALSE,TRUE,TRUE,TRUE
+C32,setiap-saat,informasi-sengketa-informasi,Informasi Sengketa Informasi,Infokom,,,,Data sengketa informasi,statis,tahunan,statis_12bln,,32,TRUE,FALSE,TRUE,TRUE,TRUE
+C33,setiap-saat,jumlah-jenis-gambaran-umum-pelanggaran-dan-laporan-penindaka,Jumlah Jenis Gambaran Umum Pelanggaran dan Laporan Penindakannya,TU,,,,Laporan WBS,statis,tahunan,statis_12bln,,33,TRUE,FALSE,TRUE,TRUE,TRUE
+C34,setiap-saat,peta-kerawanan-kejahatan-obat-dan-makanan,Peta Kerawanan Kejahatan Obat dan Makanan,Penindakan,,,,"Jumlah, Jenis, Sebaran",statis,tahunan,statis_12bln,,34,TRUE,FALSE,TRUE,TRUE,TRUE
+C35,setiap-saat,hasil-patorli-siber,Hasil Patorli Siber,Penindakan,,,,,statis,tahunan,statis_12bln,,35,TRUE,FALSE,TRUE,TRUE,TRUE
+C36,setiap-saat,jumlah-dan-jenis-umkm-yang-memperoleh-ijin-edar,Jumlah dan Jenis UMKM yang memperoleh ijin Edar,Sertifikasi,,,,"Jumlah, Jenis, Sebaran",statis,tahunan,statis_12bln,,36,TRUE,FALSE,TRUE,TRUE,TRUE
+C37,setiap-saat,jumlah-dan-jenis-umkm-di-pulau-lombok,Jumlah dan Jenis UMKM di Pulau Lombok,Sertifikasi,,,,"Jumlah, Jenis, Sebaran",statis,tahunan,statis_12bln,,37,TRUE,FALSE,TRUE,TRUE,TRUE
+C42,setiap-saat,persyaratan-perizinan,Persyaratan Perizinan,Sertifikasi,,,,Perizinan setiap komoditi sesuai Standar Pelayanan,statis,tahunan,statis_12bln,,38,TRUE,FALSE,TRUE,TRUE,TRUE
+C38,setiap-saat,jumlah-dan-jenis-sarana-obat,Jumlah dan Jenis Sarana Obat,Inspeksi,,,,"Jumlah, Jenis, Sebaran",statis,tahunan,statis_12bln,,39,TRUE,FALSE,TRUE,TRUE,TRUE
+C39,setiap-saat,jumlah-dan-jenis-sarana-kosmetik,Jumlah dan Jenis Sarana Kosmetik,Inspeksi,,,,"Jumlah, Jenis, Sebaran",statis,tahunan,statis_12bln,,40,TRUE,FALSE,TRUE,TRUE,TRUE
+C40,setiap-saat,jumlah-dan-jenis-sarana-ot-dan-sk,Jumlah dan Jenis Sarana OT dan SK,Inspeksi,,,,"Jumlah, Jenis, Sebaran",statis,tahunan,statis_12bln,,41,TRUE,FALSE,TRUE,TRUE,TRUE
+C41,setiap-saat,jumlah-dan-jenis-sarana-pangan,Jumlah dan Jenis Sarana Pangan,Inspeksi,,,,"Jumlah, Jenis, Sebaran",statis,tahunan,statis_12bln,,42,TRUE,FALSE,TRUE,TRUE,TRUE
+D43,pengadaan,rencana-umum-pengadaan-rup,Rencana Umum Pengadaan (RUP),TU,,,,Dokumen RUP,jumlah,tahunan,tahun_berjalan,,43,TRUE,FALSE,TRUE,TRUE,TRUE
+D44,pengadaan,pengumuman-pengadaan,Pengumuman Pengadaan,TU,,,,Informasi paket pengadaan,statis,tahunan,statis_12bln,,44,TRUE,FALSE,TRUE,TRUE,TRUE
+D45,pengadaan,informasi-tender,Informasi Tender,TU,,,,Proses tender,statis,tahunan,statis_12bln,,45,TRUE,FALSE,TRUE,TRUE,TRUE
+D46,pengadaan,pengumuman-pemenang-tender,Pengumuman Pemenang Tender,TU,,,,Pengumuman pemenang,statis,tahunan,statis_12bln,,46,TRUE,FALSE,TRUE,TRUE,TRUE
+D47,pengadaan,ringkasan-kontrak,Ringkasan Kontrak,TU,,,,Ringkasan kontrak pengadaan,statis,tahunan,statis_12bln,,47,TRUE,FALSE,TRUE,TRUE,TRUE
+D48,pengadaan,realisasi-pengadaan,Realisasi Pengadaan,TU,,,,Laporan realisasi,statis,tahunan,statis_12bln,,48,TRUE,FALSE,TRUE,TRUE,TRUE
+D49,pengadaan,pengadaan-e-purchasing,Pengadaan E-Purchasing,TU,,,,Pengadaan melalui e-catalog,statis,tahunan,statis_12bln,,49,TRUE,FALSE,TRUE,TRUE,TRUE
+D50,pengadaan,link-lpse,Link LPSE,TU,,,,Link ke LPSE,link,setiap_saat,link_aktif,,50,TRUE,FALSE,TRUE,TRUE,TRUE
+D51,pengadaan,link-sirup-lkpp,Link SIRUP LKPP,TU,,,,Link RUP pada SIRUP,jumlah,tahunan,tahun_berjalan,,51,TRUE,FALSE,TRUE,TRUE,TRUE
+E52,ppid,profil-ppid-pelaksana,Profil PPID Pelaksana,Infokom,,,,"Sejarah, Visi dan Misi, Tugas dan Fungsi, Struktur Organisasi",statis,tahunan,statis_12bln,,52,TRUE,FALSE,TRUE,TRUE,TRUE
+E53,ppid,regulasi-ppid-pelaksana,Regulasi PPID Pelaksana,Infokom,,,,SK Tim PPID Tahun 2026,periode,tahunan,tahun_berjalan,,53,TRUE,FALSE,TRUE,TRUE,TRUE
+E54,ppid,ringkasan-laporan-layanan-informasi-publik,Ringkasan Laporan Layanan Informasi Publik,Infokom,,,,,statis,tahunan,statis_12bln,,54,TRUE,FALSE,TRUE,TRUE,TRUE
+E55,ppid,register-permintaan-informasi-publik,Register Permintaan Informasi Publik,Infokom,,,,SOP pengelolaan informasi,periode,triwulan,triwulan,,55,TRUE,FALSE,TRUE,TRUE,TRUE
+E56,ppid,ringkasan-laporan-keberatan,Ringkasan Laporan Keberatan,Infokom,,,,SOP klasifikasi informasi,statis,tahunan,statis_12bln,,56,TRUE,FALSE,TRUE,TRUE,TRUE
+E57,ppid,laporan-tahunan-ppid,Laporan Tahunan PPID,Infokom,,,,,periode,tahunan,tahunan_T-1,,57,TRUE,FALSE,TRUE,TRUE,TRUE
+E59,ppid,laporan-monev-ppid-pelaksana,Laporan Monev PPID Pelaksana,Infokom,,,,,statis,tahunan,statis_12bln,,58,TRUE,FALSE,TRUE,TRUE,TRUE
+E60,ppid,media-layanan-ppid,Media Layanan PPID,Infokom,,,,"IG, Youtube, dll",link,setiap_saat,link_aktif,,59,TRUE,FALSE,TRUE,TRUE,TRUE
+E61,ppid,maklumat-pelayanan-ppid,Maklumat Pelayanan PPID,Infokom,,,,,statis,tahunan,statis_12bln,,60,TRUE,FALSE,TRUE,TRUE,TRUE
+E62,ppid,biaya-layanan-ppid,Biaya Layanan PPID,Infokom,,,,,statis,tahunan,statis_12bln,,61,TRUE,FALSE,TRUE,TRUE,TRUE
+E63,ppid,jadwal-layanan-ppid,Jadwal Layanan PPID,Infokom,,,,,statis,tahunan,statis_12bln,,62,TRUE,FALSE,TRUE,TRUE,TRUE
+E64,ppid,sop-pengelolaan-permintaan-informasi-publik,SOP Pengelolaan Permintaan Informasi Publik,Infokom,,,,,statis,tahunan,statis_12bln,,63,TRUE,FALSE,TRUE,TRUE,TRUE
+E65,ppid,sop-pengajuan-keberatan,SOP Pengajuan Keberatan,Infokom,,,,,statis,tahunan,statis_12bln,,64,TRUE,FALSE,TRUE,TRUE,TRUE
+E66,ppid,sop-penetapan-dan-pemuktahiran-dip,SOP Penetapan dan Pemuktahiran DIP,Infokom,,,,,statis,tahunan,statis_12bln,,65,TRUE,FALSE,TRUE,TRUE,TRUE
+E67,ppid,sop-pengujian-konsekuensi,SOP Pengujian Konsekuensi,Infokom,,,,,statis,tahunan,statis_12bln,,66,TRUE,FALSE,TRUE,TRUE,TRUE
+E68,ppid,sop-pengumuman-informasi-publik,SOP Pengumuman Informasi Publik,Infokom,,,,,statis,tahunan,statis_12bln,,67,TRUE,FALSE,TRUE,TRUE,TRUE
+E69,ppid,sop-pendokumentasian-informasi-publik,SOP Pendokumentasian Informasi Publik,Infokom,,,,,statis,tahunan,statis_12bln,,68,TRUE,FALSE,TRUE,TRUE,TRUE
+E70,ppid,sop-maklumat-pelayanan-informasi-publik,SOP Maklumat Pelayanan Informasi Publik,Infokom,,,,,statis,tahunan,statis_12bln,,69,TRUE,FALSE,TRUE,TRUE,TRUE
+E71,ppid,sop-pengelolaan-pengaduan,SOP Pengelolaan Pengaduan,Infokom,,,,,statis,tahunan,statis_12bln,,70,TRUE,FALSE,TRUE,TRUE,TRUE
+E72,ppid,daftar-arsip-ppid,Daftar Arsip PPID,TU,,,,Arsip informasi publik,statis,tahunan,statis_12bln,,71,TRUE,FALSE,TRUE,TRUE,TRUE
+E73,ppid,dokumentasi-kegiatan-ppid,Dokumentasi Kegiatan PPID,Infokom,,,,Foto kegiatan sosialisasi,statis,tahunan,statis_12bln,,72,TRUE,FALSE,TRUE,TRUE,TRUE
+E74,ppid,kegiatan-diseminasi-kip,Kegiatan Diseminasi KIP,Infokom,,,,Sosialisasi keterbukaan informasi,statis,tahunan,statis_12bln,,73,TRUE,FALSE,TRUE,TRUE,TRUE
+E75,ppid,laporan-medsos,Laporan Medsos,Infokom,,,,Dilengkapi Data analytics,statis,tahunan,statis_12bln,,74,TRUE,FALSE,TRUE,TRUE,TRUE
+E76,ppid,laporan-informasi-dan-pengaduan,Laporan Informasi dan Pengaduan,Infokom,,,,,statis,tahunan,statis_12bln,,75,TRUE,FALSE,TRUE,TRUE,TRUE
+E77,ppid,inovasi-layanan-informasi-publik,Inovasi Layanan Informasi Publik,Infokom,,,,Inovasi layanan PPID,statis,tahunan,statis_12bln,,76,TRUE,FALSE,TRUE,TRUE,TRUE
+AN01,berkala,program-dan-kegiatan,Program dan Kegiatan,TU,,,,,statis,tahunan,statis_tanpa_batas,,77,TRUE,FALSE,TRUE,FALSE,TRUE
+AN02,berkala,regulasi-obat-dan-makanan,Regulasi Obat dan Makanan,TU,,,,,link,setiap_saat,link_aktif,,78,TRUE,FALSE,TRUE,FALSE,TRUE
+AN03,berkala,tata-cara-pengaduan-penyalahgunaan-wewenang,Tata Cara Pengaduan Penyalahgunaan Wewenang,TU,,,,,statis,tahunan,statis_tanpa_batas,,79,TRUE,FALSE,TRUE,FALSE,TRUE
+AN04,berkala,ketenagakerjaan,Ketenagakerjaan,TU,,,,,statis,tahunan,statis_tanpa_batas,,80,TRUE,FALSE,TRUE,FALSE,TRUE
+AN05,berkala,pengaduan-masyarakat,Pengaduan Masyarakat,Infokom,,,,,statis,tahunan,statis_tanpa_batas,,81,TRUE,FALSE,TRUE,FALSE,TRUE
+AN06,berkala,pengawasan-internal,Pengawasan Internal,TU,,,,,statis,tahunan,statis_tanpa_batas,,82,TRUE,FALSE,TRUE,FALSE,TRUE
+CN01,setiap-saat,rekapitulasi-realisasi-pnbp,Rekapitulasi Realisasi PNBP,TU,,,,,periode,tahunan,tahunan_T-1,,83,TRUE,FALSE,TRUE,FALSE,TRUE
+CN02,setiap-saat,nota-kesepahaman-dan-perjanjian-kerja-sama,Nota Kesepahaman dan Perjanjian Kerja Sama,TU,,,,,statis,tahunan,statis_tanpa_batas,,84,TRUE,FALSE,TRUE,FALSE,TRUE
+CN03,setiap-saat,dokumen-pendukung-kebijakan,Dokumen Pendukung Kebijakan,TU,,,,,statis,tahunan,statis_tanpa_batas,,85,TRUE,FALSE,TRUE,FALSE,TRUE
+CN04,setiap-saat,peraturan-keputusan-dan-kebijakan,Peraturan Keputusan dan Kebijakan,TU,,,,,statis,tahunan,statis_tanpa_batas,,86,TRUE,FALSE,TRUE,FALSE,TRUE
+CN05,setiap-saat,informasi-organisasi-administrasi-kepegawaian-dan-keuangan,"Informasi Organisasi, Administrasi Kepegawaian dan Keuangan",TU,,,,,statis,tahunan,statis_tanpa_batas,,87,TRUE,FALSE,TRUE,FALSE,TRUE
+CN06,setiap-saat,surat-menyurat-pimpinan,Surat Menyurat Pimpinan,TU,,,,,statis,tahunan,statis_tanpa_batas,,88,TRUE,FALSE,TRUE,FALSE,TRUE
+CN07,setiap-saat,data-perbendaharaan-dan-inventaris-kantor-audited,Data Perbendaharaan dan Inventaris Kantor (Audited),TU,,,,,periode,tahunan,tahunan_T-1,,89,TRUE,FALSE,TRUE,FALSE,TRUE
+CN08,setiap-saat,hasil-penelitian,Hasil Penelitian,TU,,,,,statis,tahunan,statis_tanpa_batas,,90,TRUE,FALSE,TRUE,FALSE,TRUE
+CN09,setiap-saat,peraturan-perundang-undangan-yang-telah-disahkan-dan-kajian,Peraturan Perundang-undangan yang Telah Disahkan dan Kajian Analisis Hukum,TU,,,,,statis,tahunan,statis_tanpa_batas,,91,TRUE,FALSE,TRUE,FALSE,TRUE
+CN10,setiap-saat,informasi-dan-kebijakan-yang-disampaikan-terbuka-untuk-umum,Informasi dan Kebijakan yang Disampaikan Terbuka untuk Umum,TU,,,,,statis,tahunan,statis_tanpa_batas,,92,TRUE,FALSE,TRUE,FALSE,TRUE
+CN11,setiap-saat,informasi-yang-wajib-disediakan-secara-berkala,Informasi yang Wajib Disediakan Secara Berkala,TU,,,,,statis,tahunan,statis_tanpa_batas,,93,TRUE,FALSE,TRUE,FALSE,TRUE
+CN12,setiap-saat,laporan-evaluasi-paruh-waktu-renstra,Laporan Evaluasi Paruh Waktu Renstra,TU,,,,,statis,tahunan,statis_tanpa_batas,,94,TRUE,FALSE,TRUE,FALSE,TRUE
+CN13,setiap-saat,sk-indikator-kinerja-utama,SK Indikator Kinerja Utama,TU,,,,,periode,tahunan,tahun_berjalan,,95,TRUE,FALSE,TRUE,FALSE,TRUE
+CN14,setiap-saat,kebijakan-sistem-manajemen-terintegrasi,Kebijakan Sistem Manajemen Terintegrasi,TU,,,,,statis,tahunan,statis_tanpa_batas,,96,TRUE,FALSE,TRUE,FALSE,TRUE
+CN15,setiap-saat,surat-perjanjian-pihak-ketiga,Surat Perjanjian Pihak Ketiga,TU,,,,,statis,tahunan,statis_tanpa_batas,,97,TRUE,FALSE,TRUE,FALSE,TRUE
+CN16,setiap-saat,kegiatan-pelayanan-informasi-publik,Kegiatan Pelayanan Informasi Publik,Infokom,,,,,statis,tahunan,statis_tanpa_batas,,98,TRUE,FALSE,TRUE,FALSE,TRUE
+FN01,lainnya,reformasi-birokrasi,Reformasi Birokrasi,TU,,,,,statis,tahunan,statis_tanpa_batas,,99,TRUE,FALSE,TRUE,FALSE,TRUE
+FN02,lainnya,daily-update,Daily Update,Infokom,,,,,event,bulanan,event_30hari,,100,TRUE,FALSE,TRUE,FALSE,TRUE
+FN03,lainnya,galeri-inovasi,Galeri Inovasi,Infokom,,,,,statis,tahunan,statis_tanpa_batas,,101,TRUE,FALSE,TRUE,FALSE,TRUE

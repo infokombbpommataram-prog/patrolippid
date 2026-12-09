@@ -1,0 +1,19 @@
+name = "informasipublik-bpommtr"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+[[kv_namespaces]]
+binding = "SNAPSHOT"
+id = "GANTI_DENGAN_KV_NAMESPACE_ID_SNAPSHOT"
+
+# Opsional: penghitung kegagalan /health Patroli. Boleh memakai namespace STATE yang sama.
+[[kv_namespaces]]
+binding = "STATE"
+id = "GANTI_DENGAN_KV_NAMESPACE_ID_STATE"
+
+[vars]
+PATROLI_BASE_URL = "https://patroli-ppid-bpommtr.GANTI-SUBDOMAIN.workers.dev"
+
+# Satu dari lima cron trigger paket gratis dipakai di sini.
+[triggers]
+crons = ["*/30 * * * *"]
